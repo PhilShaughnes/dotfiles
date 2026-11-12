@@ -20,11 +20,11 @@ Then as `<user>`:
     cd ~/.config/dotfiles
     PATH=~/.local/bin:$PATH
     GOBIN=~/.local/bin mise exec go@latest -- go install github.com/philshaughnes/dots@latest
-    dots apply -f base.toml -f agents.toml          # + -f g4.toml on bb8 (BEFORE mise install)
+    dots apply -f base.toml -f personal.toml -f agents.toml   # + -f g4.toml on bb8 (BEFORE mise install)
     exec bash       # picks up env.base (mise shims, PATH); bash is the sandbox shell
     mise install
 
-    # repos: base.toml clones the private forge repo (~/.config/forge) - manifests per machine
+    # repos: personal.toml clones the private forge repo (~/.config/forge) - manifests per machine
     dots apply -f ~/.config/forge/me-air.toml   # e.g.; -f paths are relative to ~/.config/dotfiles
 
 ## mac
@@ -36,4 +36,4 @@ TODO: stale - still assumes asdf, chezmoi and Intel brew (/usr/local).
     brew bundle --file setup/Brewfile
     sh setup/mac-settings.sh   # optional: macOS defaults
 
-Then clone, `dots apply -f base.toml -f mac.toml -f agents.toml`, `mise install`.
+Then clone, `dots apply -f base.toml -f personal.toml -f mac.toml -f agents.toml`, `mise install`.

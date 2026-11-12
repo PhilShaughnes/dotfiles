@@ -1,0 +1,19 @@
+# personal machines only (mac, bb8) - work machines get identity from lmos
+
+# identity: base .gitconfig includes ~/.config/git/identity.gitconfig,
+# jj loads everything in ~/.config/jj/conf.d/
+[[dotfiles]]
+name = "git-identity"
+src  = "~/.config/dotfiles/files/git/identity.personal.gitconfig"
+dest = "~/.config/git/identity.gitconfig"
+
+[[dotfiles]]
+name = "jj-identity"
+src  = "~/.config/dotfiles/files/jj/identity.personal.toml"
+dest = "~/.config/jj/conf.d/identity.toml"
+
+# private repo manifests (code/me, code/ref, ...) - dotfiles is public, forge is not
+[[repos]]
+name = "forge"
+url  = "git@github.com:PhilShaughnes/forge.git"
+dest = "~/.config/forge"

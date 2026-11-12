@@ -1,6 +1,5 @@
 [user]
 	name = Phil Shaughnessy
-	email = philip.shaughnessy@gmail.com
 
 [core]
 	autocrlf = false
@@ -9,9 +8,6 @@
 	editor = nvim
 	pager = less -x1,3
 	; pager = bat --style="grid"
-
-[includeIf "gitdir:~/gg/"]
-	path = ~/.config/system/gg.gitconfig
 
 [alias]
 	co = checkout
@@ -69,3 +65,7 @@
 
 ; git config remote.origin.fetch +refs/heads/*:refs/remotes/origin/*
 ;
+
+# per-machine identity (email, path overrides), linked by personal.toml or lmos
+[include]
+	path = ~/.config/git/identity.gitconfig

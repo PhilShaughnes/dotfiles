@@ -2,13 +2,7 @@
 
 [user]
 name = "Phil"
-email = "philip.shaughnessy@gmail.com"
-
-# override user.email if the repository is located under ~/gg
-[[--scope]]
---when.repositories = ["~/gg"]
-[--scope.user]
-email = "phil.shaughnessy@greenlight.guru"
+# email comes from conf.d/identity.toml (per machine: personal.toml or lmos)
 
 [templates]
 git_push_bookmark = '"phil/push-" ++ change_id.short()'
