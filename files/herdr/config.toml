@@ -17,6 +17,16 @@ prefix = "ctrl+a"
 cycle_pane_next = ["prefix+tab", "ctrl+s"]
 split_vertical = "prefix+backslash"
 
+[[keys.command]]
+key = "prefix+t"
+type = "plugin_action"
+command = "herdr-tsk.open-board"
+
+[[keys.command]]
+key = "prefix+a"
+type = "plugin_action"
+command = "herdr-tsk.quick-capture"
+
 [ui.toast]
 # background notification popups: "off" (default) | "herdr" (in-app) | "system" (macOS)
 delivery = "herdr"
