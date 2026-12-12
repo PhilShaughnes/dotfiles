@@ -51,6 +51,7 @@ cmake = "latest"
 # my tools - pinned; bump on release (`just release-*` in each repo)
 "github:PhilShaughnes/dots" = "0.1.0"
 "github:PhilShaughnes/pingen" = "0.1.0"
+"github:qu8n/mddog" = "latest"
 
 [settings]
 experimental = true
